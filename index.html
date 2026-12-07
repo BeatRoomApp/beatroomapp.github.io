@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="it" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.className = "js";</script>
+
+  <!-- TESTO: titolo della scheda del browser e descrizione -->
+  <title>BeatRoom | Beat the distance</title>
+  <meta name="description" content="BeatRoom è l'app social per il freestyle rap: sessioni a distanza sui beat dei producer. Guarda il video di Giulio e Stefano e scopri come investire.">
+
+  <!-- Il sito si condivide via link: per ora non deve comparire sui motori di ricerca -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#07060a">
+  <meta name="color-scheme" content="dark">
+
+  <!-- TESTO: anteprima del link (WhatsApp, LinkedIn, email). Gli indirizzi devono restare assoluti. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BeatRoom">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:title" content="BeatRoom | Beat the distance">
+  <meta property="og:description" content="L'app social per il freestyle rap: sessioni a distanza sui beat dei producer. Guarda il video di Giulio e Stefano.">
+  <meta property="og:url" content="https://beatroomapp.github.io/">
+  <meta property="og:image" content="https://beatroomapp.github.io/assets/img/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo di BeatRoom, un disco in vinile rosso, su fondo scuro con luci viola e rosse">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BeatRoom | Beat the distance">
+  <meta name="twitter:description" content="L'app social per il freestyle rap: sessioni a distanza sui beat dei producer. Guarda il video di Giulio e Stefano.">
+  <meta name="twitter:image" content="https://beatroomapp.github.io/assets/img/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Logo di BeatRoom, un disco in vinile rosso, su fondo scuro con luci viola e rosse">
+
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://www.youtube.com">
+  <link rel="preconnect" href="https://www.youtube-nocookie.com">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <!-- TESTO: link nascosto per chi naviga da tastiera -->
+  <a class="skip-link" href="#contenuto">Vai al contenuto</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./">
+        <img src="assets/img/logo-128.webp" srcset="assets/img/logo-128.webp 128w, assets/img/logo-192.webp 192w" sizes="52px" alt="BeatRoom, torna all'inizio" width="128" height="128">
+      </a>
+      <!-- TESTO: pulsante in alto a destra -->
+      <a class="btn btn-ghost" href="#contatti">Contattaci</a>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <section class="hero shell" aria-labelledby="titolo">
+      <!-- TESTO: titolo principale. Ogni <span class="riga"> è una riga su schermi grandi;
+           "BeatRoom" è dentro <span class="brand-word"> per il gradiente. -->
+      <h1 id="titolo" class="hero-title">
+        <span class="riga">Eccoti!</span>
+        <span class="riga">Siamo Giulio e Stefano</span>
+        <span class="riga">e questo è <span class="brand-word">BeatRoom</span>,</span>
+        <span class="riga">Buona Visione</span>
+      </h1>
+
+      <!-- TESTO: data-video-title è il nome del video letto dagli screen reader -->
+      <div class="video" data-video data-video-title="Video di presentazione di BeatRoom">
+        <!-- TESTO: pulsante per attivare l'audio -->
+        <button class="audio-btn" type="button" hidden>
+          <span class="audio-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false"><path d="M13 4.5 7.5 9H4v6h3.5l5.5 4.5v-15Z" fill="currentColor"/></svg>
+            <span class="eq"><i></i><i></i><i></i></span>
+          </span>
+          <span>Attiva l'audio</span>
+        </button>
+        <div class="video-frame">
+          <div class="video-cover">
+            <img class="video-cover-logo" src="assets/img/logo-192.webp" srcset="assets/img/logo-128.webp 128w, assets/img/logo-192.webp 192w" sizes="96px" alt="" width="192" height="192">
+            <!-- TESTO: link mostrato se il video non si carica -->
+            <a class="btn btn-light video-fallback" href="https://www.youtube.com/watch?v=vh6hhyZKvVw" target="_blank" rel="noopener">Guarda il video su YouTube<span class="sr-only"> (si apre in una nuova scheda)</span></a>
+          </div>
+          <div class="video-player" id="video-player"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="invest shell" id="contatti" aria-labelledby="titolo-contatti">
+      <div class="invest-head reveal">
+        <!-- TESTO: titolo e sottotitolo della sezione investimento -->
+        <h2 id="titolo-contatti" class="invest-title">Se sei interessato a capire meglio di cosa si tratta o vorresti entrare in questa realtà</h2>
+        <p class="lead">Compila il form qui sotto e lascia che noi ti contattiamo</p>
+      </div>
+
+      <div class="form-area reveal">
+        <form class="form" id="form-investitori" novalidate>
+          <!-- Campi tecnici per Web3Forms: non cambiare i "name" -->
+          <!-- TESTO: oggetto dell'email che ricevete -->
+          <input type="hidden" name="subject" value="Nuovo contatto investitore – BeatRoom">
+          <input type="hidden" name="from_name" value="Sito BeatRoom">
+          <input type="checkbox" name="botcheck" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <!-- TESTO: etichette, suggerimenti e messaggi di errore dei campi
+               (data-msg-required = campo vuoto, data-msg-invalid = formato sbagliato) -->
+          <div class="form-fields">
+            <div class="field">
+              <label for="f-nome">Nome e cognome</label>
+              <input class="input" id="f-nome" name="Nome e cognome" type="text" autocomplete="name" maxlength="120" required
+                     aria-describedby="f-nome-errore" data-validate
+                     data-msg-required="Inserisci nome e cognome.">
+              <p class="field-error" id="f-nome-errore" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input class="input" id="f-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="160" required
+                     placeholder="nome@esempio.it"
+                     aria-describedby="f-email-errore" data-validate
+                     data-msg-required="Inserisci la tua email."
+                     data-msg-invalid="Controlla l'email: il formato è nome@esempio.it.">
+              <p class="field-error" id="f-email-errore" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-telefono">Telefono <span class="optional">facoltativo</span></label>
+              <input class="input" id="f-telefono" name="Telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="30"
+                     placeholder="+39 333 123 4567"
+                     aria-describedby="f-telefono-errore" data-validate
+                     data-msg-invalid="Controlla il numero: usa solo cifre, spazi e il prefisso +.">
+              <p class="field-error" id="f-telefono-errore" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="f-profilo">Profilo</label>
+              <select class="input" id="f-profilo" name="Profilo" required
+                      aria-describedby="f-profilo-errore" data-validate
+                      data-msg-required="Seleziona il profilo che ti descrive meglio.">
+                <option value="" selected disabled>Seleziona il tuo profilo</option>
+                <option>Business angel</option>
+                <option>Fondo / VC</option>
+                <option>Acceleratore o incubatore</option>
+                <option>Azienda o partner strategico</option>
+                <option>Artista, producer o etichetta</option>
+                <option>Altro</option>
+              </select>
+              <p class="field-error" id="f-profilo-errore" hidden></p>
+            </div>
+
+            <div class="field field--full">
+              <label for="f-messaggio">Messaggio <span class="optional">facoltativo</span></label>
+              <textarea class="input" id="f-messaggio" name="Messaggio" rows="5" maxlength="2000"
+                        placeholder="Cosa vorresti sapere su BeatRoom?"></textarea>
+            </div>
+
+            <div class="field field--full field--check">
+              <div class="check">
+                <input id="f-privacy" type="checkbox" name="Consenso privacy" value="Sì" required
+                       aria-describedby="f-privacy-errore" data-validate
+                       data-msg-required="Per inviare la richiesta serve il tuo consenso al trattamento dei dati.">
+                <label for="f-privacy">Ho letto l'<a href="privacy.html" target="_blank" rel="noopener">informativa privacy<span class="sr-only"> (si apre in una nuova scheda)</span></a> e acconsento al trattamento dei miei dati per essere ricontattato</label>
+              </div>
+              <p class="field-error" id="f-privacy-errore" hidden></p>
+            </div>
+          </div>
+
+          <div class="form-actions">
+            <!-- TESTO: pulsante di invio e stato di caricamento -->
+            <button class="btn btn-primary btn-submit" type="submit">
+              <span class="btn-label">Invia richiesta</span>
+              <span class="btn-label-busy" hidden><span class="spinner" aria-hidden="true"></span>Invio in corso…</span>
+            </button>
+          </div>
+
+          <div class="form-alert" id="form-alert" role="alert"></div>
+          <p class="sr-only" id="form-status" role="status"></p>
+        </form>
+
+        <!-- TESTO: messaggio d'errore se l'invio non riesce -->
+        <template id="testo-errore-invio">
+          <p>Invio non riuscito. Controlla la connessione e riprova, oppure scrivici a <a href="mailto:beatroomapp@gmail.com">beatroomapp@gmail.com</a>.</p>
+        </template>
+
+        <div class="form-success" id="form-success" tabindex="-1" hidden>
+          <span class="success-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>
+          </span>
+          <!-- TESTO: conferma dopo l'invio -->
+          <p class="success-text">Grazie! Ti contatteremo a breve.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <img class="footer-logo" src="assets/img/logo-128.webp" srcset="assets/img/logo-128.webp 128w, assets/img/logo-192.webp 192w" sizes="64px" alt="BeatRoom" width="128" height="128" loading="lazy">
+      <!-- TESTO: footer -->
+      <p class="footer-tagline" lang="en">Beat the distance</p>
+      <ul class="footer-links">
+        <li><a href="mailto:beatroomapp@gmail.com">beatroomapp@gmail.com</a></li>
+        <li><a href="privacy.html">Informativa privacy</a></li>
+      </ul>
+      <p class="copyright">© 2026 BeatRoom</p>
+      <p class="disclaimer">Le informazioni contenute in questo sito hanno finalità esclusivamente informative e non costituiscono offerta al pubblico di prodotti finanziari né sollecitazione all'investimento.</p>
+    </div>
+  </footer>
+</body>
+</html>
