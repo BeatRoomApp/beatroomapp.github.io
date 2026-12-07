@@ -1,6 +1,6 @@
 # Sito investitori BeatRoom
 
-Sito statico di una sola pagina per i potenziali investitori di BeatRoom, pubblicato con GitHub Pages su **https://beatroomapp.github.io/**.
+Sito statico di una sola pagina per i potenziali investitori di BeatRoom, pubblicato con GitHub Pages su **https://beatroom.github.io/**.
 
 Non serve installare nulla e non c'è nessun passaggio di "build": i file di questa cartella sono esattamente quelli che vanno online.
 
